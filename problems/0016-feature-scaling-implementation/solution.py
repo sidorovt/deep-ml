@@ -1,12 +1,11 @@
 import numpy as np
+from sklearn.preprocessing import StandardScaler, MinMaxScaler
 
 def feature_scaling(data: np.ndarray) -> (np.ndarray, np.ndarray):
-    mean = np.mean(data, axis=0)
-    std = np.std(data, axis=0)
-    standardized_data = (data - mean)/std
+    std = StandardScaler()
+    standardized_data = std.fit_transform(data)
     
-    min_val = np.min(data, axis=0)
-    max_val = np.max(data, axis=0)
-    normalized_data = (data - min_val)/(max_val - min_val)
+    min_max = MinMaxScaler()
+    normalized_data = min_max.fit_transform(data)
 
-    return standardized_data, normalized_data
+    return np.round(standardized_data, 4), np.round(normalized_data, 4)
