@@ -1,12 +1,14 @@
 import numpy as np
 import pandas as pd
+from sklearn.preprocessing import OneHotEncoder
 
 def to_categorical(x, n_col=None) -> np.array:
     if n_col is None:
         n_col = np.max(x) + 1
     
-    df = pd.get_dummies(x)
+    x_reshaped = x.reshape(-1, 1)
 
-    df = df.reindex(columns=range(n_col), fill_value=0)
+    categories = [np.arange(n_col)]
 
-    return df.to_numpy(dtype=float)
+    encoder = OneHotEncoder(categories=categories, sparse_output=False)
+    return encoder.fit_transform(x_reshaped)
