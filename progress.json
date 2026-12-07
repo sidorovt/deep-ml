@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:33:31.227Z",
+  "generated_at": "2026-12-07T17:28:41.880Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -247,6 +247,19 @@
       "last_pushed_at": "2026-12-06T10:33:31.217Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:43": {
+      "kind": "problem",
+      "id": "43",
+      "title": "Implement Ridge Regression Loss Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/43",
+      "path": "problems/0043-implement-ridge-regression-loss-function",
+      "first_solved_at": "2026-12-07T17:28:41.459Z",
+      "last_pushed_at": "2026-12-07T17:28:41.459Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
