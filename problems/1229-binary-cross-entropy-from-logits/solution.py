@@ -1,4 +1,4 @@
-import numpy as np
+import torch
 
 def bce_with_logits(logits, targets):
     """Mean BCE-with-logits loss, numerically stable, rounded to 4 decimals.
@@ -10,9 +10,6 @@ def bce_with_logits(logits, targets):
     Returns:
         float: mean loss rounded to 4 decimal places.
     """
-    x = np.array(logits)
-    y = np.array(targets)
+    l = torch.maximum(logits, torch.tensor(0.0)) - (logits * targets) + (torch.log(1 + torch.exp(-(torch.abs(logits)))))
 
-    l = np.maximum(x, 0) - (x * y) + (np.log(1 + np.exp(-(np.abs(x)))))
-
-    return round(float(np.mean(l)), 4)
+    return round(float(torch.mean(l)), 4)
