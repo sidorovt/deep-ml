@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:55:51.380Z",
+  "generated_at": "2026-12-24T16:01:20.176Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -351,6 +351,19 @@
       "last_pushed_at": "2026-12-24T15:55:50.834Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:52": {
+      "kind": "problem",
+      "id": "52",
+      "title": "Implement Recall Metric in Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/52",
+      "path": "problems/0052-implement-recall-metric-in-binary-classification",
+      "first_solved_at": "2026-12-24T16:01:19.610Z",
+      "last_pushed_at": "2026-12-24T16:01:19.610Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
