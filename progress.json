@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:10:13.763Z",
+  "generated_at": "2026-12-24T16:21:35.137Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -375,6 +375,19 @@
       "path": "problems/0061-implement-f-score-calculation-for-binary-classification",
       "first_solved_at": "2026-12-24T16:10:13.016Z",
       "last_pushed_at": "2026-12-24T16:10:13.016Z",
+      "language": "python",
+      "lines": 24
+    },
+    "problem:77": {
+      "kind": "problem",
+      "id": "77",
+      "title": "Calculate Performance Metrics for a Classification Model",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/77",
+      "path": "problems/0077-calculate-performance-metrics-for-a-classification-model",
+      "first_solved_at": "2026-12-24T16:21:34.594Z",
+      "last_pushed_at": "2026-12-24T16:21:34.594Z",
       "language": "python",
       "lines": 24
     }
